@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" role="img" aria-labelledby="t d">
+<title id="t">Integrated Well Log &amp; Reservoir Lithology</title><desc id="d">Unified project banner for well log lithology classification, visualization, geores reservoir lithology, and ADWL reservoir.</desc>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#08111f"/><stop offset="1" stop-color="#12233c"/></linearGradient></defs>
+<rect width="1000" height="260" fill="url(#g)"/>
+<rect x="0" y="0" width="7" height="260" fill="#34d399"/>
+<g fill="none" stroke-width="2" opacity="0.7">
+<polyline stroke="#7c9cff" points="660,22 663,32 666,42 666,52 664,62 660,72 655,82 652,92 651,102 653,112 657,122 661,132 664,142 665,152 663,162 659,172 654,182 651,192 651,202 654,212 658,222 661,232"/>
+<polyline stroke="#34d399" points="706,22 703,32 700,42 698,52 699,62 703,72 708,82 712,92 713,102 710,112 705,122 700,132 697,142 697,152 701,162 706,172 710,182 712,192 710,202 706,212 701,222 698,232"/>
+<polyline stroke="#f59e0b" points="752,22 749,32 747,42 748,52 752,62 757,72 761,82 762,92 759,102 754,112 749,122 746,132 746,142 750,152 755,162 759,172 761,182 758,192 753,202 748,212 745,222 746,232"/>
+<polyline stroke="#a78bfa" points="798,22 801,32 802,42 800,52 796,62 792,72 790,82 792,92 797,102 802,112 805,122 804,132 800,142 795,152 791,162 790,172 793,182 798,192 802,202 804,212 801,222 797,232"/>
+</g>
+<text x="44" y="58" fill="#34d399" font-family="Segoe UI,Arial,sans-serif" font-size="13" letter-spacing="3">INTEGRATED GEOPHYSICS PROJECT</text>
+<text x="44" y="118" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="700">Well Log &amp; Reservoir Lithology</text>
+<text x="44" y="158" fill="#c7d8ea" font-family="Segoe UI,Arial,sans-serif" font-size="16">Classification  ·  W1 Visualization  ·  Geores Reservoir  ·  ADWL Reservoir</text>
+<line x1="44" y1="190" x2="520" y2="190" stroke="#34d399" stroke-width="2"/>
+<text x="44" y="222" fill="#7c9cff" font-family="Segoe UI,Arial,sans-serif" font-size="13">LAS / CSV / Excel  →  Lithology logs  →  Reservoir interpretation</text>
+</svg>
